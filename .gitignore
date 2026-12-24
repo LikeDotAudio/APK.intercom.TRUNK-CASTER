@@ -2,3 +2,12 @@
 target/
 __pycache__/
 node_modules/
+
+# Vendor material is not published. Keep your own copy here; it stays untracked.
+/SRC/KNOWN PROTOCOLS/VENDOR/RTS/SNMP/Telex-ADAM-CAP.mib
+/SRC/KNOWN PROTOCOLS/VENDOR/RTS/SNMP/Telex-Icom-MIB.mib
+/SRC/KNOWN PROTOCOLS/VENDOR/RTS/SNMP/Telex-Icom-TC.mib
+/SRC/KNOWN PROTOCOLS/VENDOR/RTS/SNMP/Telex-REG.mib
+/SRC/KNOWN PROTOCOLS/VENDOR/RTS/SNMP/Telex-RVON-CAP.mib
+/SRC/KNOWN PROTOCOLS/VENDOR/RTS/SNMP/Telex-RVON-MIB.mib
+/SRC/KNOWN PROTOCOLS/VENDOR/RTS/SNMP/Telex-TM-CAP.mib
