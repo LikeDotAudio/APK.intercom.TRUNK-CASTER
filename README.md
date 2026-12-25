@@ -19,6 +19,8 @@ SITE,FRAME,INPUT,INPUT_NAME,CLOSE/OPEN,OUTPUT_NAME,OUTPUT,FRAME,SITE
 
 **Wiki:** [Documentation/README.md](Documentation/README.md) — principles, architecture, delivery.
 
+**Start here:** [Manual](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/MANUAL.md) · [Contracts](Documentation/%F0%9F%A4%9DStandards%20and%20Protocols/CONTRACTS.md) · [Character](Documentation/%F0%9F%8F%9BPhilosophy/CHARACTER.md) · [Development ideas](Documentation/%F0%9F%92%A1Notes%20and%20Ideas/DEVELOPMENT-IDEAS.md)
+
 | | |
 |---|---|
 | **Recipe** | none — nothing here is a container. The caster and the simulators are `PODS/POD.THICK/PLUGINS/PLUGIN.TRUNK_CASTER` and `PLUGIN.TRUNK_SIM`, started with the Discovery Engine's plugins under the profile `intercom` |

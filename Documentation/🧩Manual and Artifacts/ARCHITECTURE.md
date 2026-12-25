@@ -44,3 +44,7 @@ speak are the `trunk` contract (`contracts/TRUNK.md`).
 | `SRC/TRUNK-CASTER-SDK/README.md`, `plans/` | Trunk-Caster's vocabulary, folder contract and plans — cited by the SDK wiki page and the plugins' wikis |
 | `SRC/TRUNK-SIMULATOR/*.py`, `README.md`, `emulators.json`, `fader.json`, `preview-fader.json`, `mqtt/`, `captures/` | the Python matrix simulator (typed ports `PNL01`, `IFB01` …, its own HTTP API on 8180) — a separate tool from the caster |
 | `SRC/PANELS/README.md`, `connect.json`, `streamdeck_emulator.py` | the panel model and the emulator that presses that simulator's keys |
+
+## The simulator that remains
+
+`launch_all.py` reads `emulators.json` and starts one emulator process for each vendor, each with its own map. `tc_map.py` merges the feeds and forwards `/api/*` to the owner of the matrix. `trunk_panel.py` joins as a port over `tc_protocol.py`. `rts_intercom_sim.py` is the entry point of the `rts_sim` package: `env`, `ber`, `mib`, `plan`, `device`, `audio`, `matrix`, `rvon`, `trunk_master`, `estate` and `client`.
