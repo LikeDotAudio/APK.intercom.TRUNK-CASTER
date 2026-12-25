@@ -76,5 +76,5 @@ The left column groups intercoms by continent. The box at the bottom right count
 
 - Trunk calls work only between matrices in one simulator process.
 - Only the RTS emulator exists. Other vendors are stand-ins that use it.
-- No container is built from this repository.
+- This repository builds no container.
 - The vendor manuals are notes in Markdown. Check them against the vendor documents before you rely on them.
